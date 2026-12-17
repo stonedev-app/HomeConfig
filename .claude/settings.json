@@ -26,7 +26,8 @@
       "Bash(gh repo delete *)",
       "Bash(gh release *)",
       "Bash(gh api *)"
-    ]
+    ],
+    "defaultMode": "auto"
   },
   "statusLine": {
     "type": "command",
@@ -34,7 +35,7 @@
   },
   "enabledPlugins": {
     "clangd-lsp@claude-plugins-official": true,
-    "rust-analyzer-lsp@claude-plugins-official": true
+    "rust-analyzer-lsp@claude-plugins-official": false
   },
   "outputStyle": "Concise",
   "feedbackDrafts": "off",
